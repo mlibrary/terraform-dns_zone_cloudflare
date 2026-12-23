@@ -31,7 +31,7 @@ resource "cloudflare_record" "ns" {
   type     = "NS"
   name     = each.value.name
   value    = each.value.target
-  ttl      = 3600
+  ttl      = 43200
 
   allow_overwrite = var.allow_overwrite
 }
