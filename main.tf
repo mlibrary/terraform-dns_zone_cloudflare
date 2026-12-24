@@ -20,7 +20,7 @@ resource "cloudflare_record" "mx" {
   name     = each.value.name
   value    = each.value.target
   priority = each.value.priority
-  ttl      = 3600
+  ttl      = 43200
 
   allow_overwrite = var.allow_overwrite
 }
